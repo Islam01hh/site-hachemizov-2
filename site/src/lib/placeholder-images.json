@@ -1,0 +1,274 @@
+{
+  "placeholderImages": [
+    {
+      "id": "hero-background",
+      "description": "Misty mountains of Lago-Naki plateau in Adygea at sunrise.",
+      "imageUrl": "https://images.unsplash.com/photo-1600712373856-6ee01b17477f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8bWlzdHklMjBtb3VudGFpbnN8ZW58MHx8fHwxNzY0MTU4MjkzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "misty mountains"
+    },
+    {
+      "id": "lago-naki",
+      "description": "Lago-Naki plateau, a famous landmark in Adygea.",
+      "imageUrl": "https://images.unsplash.com/photo-1622551083527-cf4d0a0000a0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxtb3VudGFpbiUyMHBsYXRlYXV8ZW58MHx8fHwxNzY0MjcxNTI5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "mountain plateau"
+    },
+    {
+      "id": "guam-gorge",
+      "description": "A narrow gauge railway running through the lush Guam Gorge.",
+      "imageUrl": "https://images.unsplash.com/photo-1679957935842-c00e047d59e2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxjYW55b24lMjByYWlsd2F5fGVufDB8fHx8MTc2NDI3Mzk0N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "canyon railway"
+    },
+    {
+      "id": "azish-cave",
+      "description": "Stalactites and stalagmites inside the Big Azish Cave.",
+      "imageUrl": "https://images.unsplash.com/photo-1664860788040-4d6442d6fb4e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxjYXZlJTIwZm9ybWF0aW9uc3xlbnwwfHx8fDE3NjQyNzE1Mjl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cave formations"
+    },
+    {
+      "id": "rufabgo-falls",
+      "description": "One of the scenic Rufabgo waterfalls surrounded by green forest.",
+      "imageUrl": "https://images.unsplash.com/photo-1651623206214-b5cc5b883f7e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxmb3Jlc3QlMjB3YXRlcmZhbGx8ZW58MHx8fHwxNzY0MjcxNTI5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "forest waterfall"
+    },
+    {
+      "id": "bolshoi-thach",
+      "description": "The majestic Bolshoi Thach mountain peak against a clear sky.",
+      "imageUrl": "https://images.unsplash.com/photo-1541800239-251649433ccf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxtb3VudGFpbiUyMHBlYWt8ZW58MHx8fHwxNzY0MjM1NTk3fDA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageHint": "mountain peak"
+    },
+    {
+      "id": "thermal-springs",
+      "description": "An outdoor thermal spring pool with steam rising.",
+      "imageUrl": "https://images.unsplash.com/photo-1683499265663-d38c13aced63?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHx0aGVybWFsJTIwcG9vbHxlbnwwfHx8fDE3NjQyNzM5NDd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "thermal pool"
+    },
+    {
+      "id": "canyons",
+      "description": "A deep canyon carved by a river in Adygea.",
+      "imageUrl": "https://images.unsplash.com/photo-1727057785984-c8d5dd1b6e45?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxyaXZlciUyMGNhbnlvbnxlbnwwfHx8fDE3NjQyNzE1Mjl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "river canyon"
+    },
+    {
+      "id": "trekking",
+      "description": "Hikers on a trail in the mountains of Adygea.",
+      "imageUrl": "https://images.unsplash.com/photo-1574616054483-24b4a33a3bea?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxtb3VudGFpbiUyMGhpa2luZ3xlbnwwfHx8fDE3NjQxODc1ODN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "mountain hiking"
+    },
+    {
+      "id": "pristine-nature",
+      "description": "Untouched forest landscape in Adygea.",
+      "imageUrl": "https://images.unsplash.com/photo-1552248734-c547a6a264e9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxwcmlzdGluZSUyMGZvcmVzdHxlbnwwfHx8fDE3NjQyNzM5NDd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "pristine forest"
+    },
+    {
+      "id": "avatar-1",
+      "description": "Avatar for a reviewer.",
+      "imageUrl": "https://images.unsplash.com/photo-1600180758890-6b94519a8ba6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxwZXJzb24lMjBwb3J0cmFpdHxlbnwwfHx8fDE3NjQyNzA2MTF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "person portrait"
+    },
+    {
+      "id": "avatar-2",
+      "description": "Avatar for a reviewer.",
+      "imageUrl": "https://images.unsplash.com/photo-1540569014015-19a7be504e3a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxwZXJzb24lMjBwb3J0cmFpdHxlbnwwfHx8fDE3NjQyNzA2MTF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "person portrait"
+    },
+    {
+      "id": "avatar-3",
+      "description": "Avatar for a reviewer.",
+      "imageUrl": "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxwZXJzb24lMjBwb3J0cmFpdHxlbnwwfHx8fDE3NjQyNzA2MTF8MA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageHint": "person portrait"
+    },
+    {
+      "id": "tips-page-header",
+      "description": "A hiker's backpack with gear.",
+      "imageUrl": "https://images.unsplash.com/photo-1596055746427-d5f61aa5df99?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxoaWtpbmclMjBnZWFyfGVufDB8fHx8MTc2NDIxOTU0OHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "hiking gear"
+    },
+    {
+      "id": "contact-page-header",
+      "description": "A view of mountains through a valley.",
+      "imageUrl": "https://images.unsplash.com/photo-1621114410742-f886ab91e6f4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxtb3VudGFpbiUyMHZhbGxleXxlbnwwfHx8fDE3NjQyNjc3ODV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "mountain valley"
+    },
+    {
+      "id": "routes-page-header",
+      "description": "A winding mountain road.",
+      "imageUrl": "https://images.unsplash.com/photo-1530296688540-3a317e00379d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxtb3VudGFpbiUyMHJvYWR8ZW58MHx8fHwxNzY0MjYwMTA3fDA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageHint": "mountain road"
+    },
+    {
+      "id": "route-classic",
+      "description": "Classic Adygea route with mountains and waterfalls.",
+      "imageUrl": "https://images.unsplash.com/photo-1598218158249-8e547375225c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxtb3VudGFpbnMlMjBhbmQlMjB3YXRlcmZhbGx8ZW58MHx8fHwxNzY0MjkxNzY5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "mountains waterfall"
+    },
+    {
+      "id": "route-active",
+      "description": "Active adventure in Adygea with canyons and panoramic views.",
+      "imageUrl": "https://images.unsplash.com/photo-1520190282873-afe1386772a1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxyYWZ0aW5nJTIwY2FueW9ufGVufDB8fHx8MTc2NDI5MTc2OXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "rafting canyon"
+    },
+    {
+      "id": "route-family",
+      "description": "Family weekend in Adygea with entertainment and fun.",
+      "imageUrl": "https://images.unsplash.com/photo-1508582925718-12be0cf69559?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxob3JzZWJhY2slMjByaWRpbmd8ZW58MHx8fHwxNzY0MjczOTQ3fDA&ixlibrb-4.1.0&q=80&w=1080",
+      "imageHint": "horseback riding"
+    },
+    {
+      "id": "route-trekking",
+      "description": "Mountain trekking route to a summit.",
+      "imageUrl": "https://images.unsplash.com/photo-1588722133842-b9e76a6f68c8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxtb3VudGFpbiUyMHRyZWtraW5nfGVufDB8fHx8MTc2NDI5MTc3MHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "mountain trekking"
+    },
+    {
+      "id": "destinations-page-header",
+      "description": "A wide panorama of Adygea mountains.",
+      "imageUrl": "https://images.unsplash.com/photo-1499336315816-097655dcfbda?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxtb3VudGFpbiUyMHBhbm9yYW1hfGVufDB8fHx8MTc2NDI3Mzk0N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "mountain panorama"
+    },
+    {
+      "id": "gallery-page-header",
+      "description": "A collage of beautiful Adygea landscapes.",
+      "imageUrl": "https://images.unsplash.com/photo-1636309449934-af4e3dcf7ac7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxsYW5kc2NhcGUlMjBjb2xsYWdlfGVufDB8fHx8MTc2NDI3Mzk0N3ww&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageHint": "landscape collage"
+    },
+    {
+      "id": "gallery-1",
+      "description": "Закат над горным хребтом, окрашивающий небо в огненные цвета.",
+      "imageUrl": "https://images.unsplash.com/photo-1559065188-2537766d864b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxtb3VudGFpbiUyMHN1bnNldHxlbnwwfHx8fDE3NjQyMTUwOTF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "mountain sunset"
+    },
+    {
+      "id": "gallery-2",
+      "description": "Туман, стелющийся по утреннему лесу в предгорьях.",
+      "imageUrl": "https://images.unsplash.com/photo-1486707471592-8e7eb7e36f78?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxmb2dneSUyMGZvcmVzdHxlbnwwfHx8fDE3NjQyMjk5MzZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "foggy forest"
+    },
+    {
+      "id": "gallery-3",
+      "description": "Зимний пейзаж с заснеженными деревьями на плато Лаго-Наки.",
+      "imageUrl": "https://images.unsplash.com/photo-1454496522488-7a8e488e8606?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHx3aW50ZXIlMjBsYW5kc2NhcGV8ZW58MHx8fHwxNzY0MjczOTQ3fDA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageHint": "winter landscape"
+    },
+    {
+      "id": "gallery-4",
+      "description": "Горная река с кристально чистой водой, текущая среди камней.",
+      "imageUrl": "https://images.unsplash.com/photo-1599161954112-300ca11ca7da?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxtb3VudGFpbiUyMHJpdmVyfGVufDB8fHx8MTc2NDI3Mzk0OHww&ixlibrb-4.1.0&q=80&w=1080",
+      "imageHint": "mountain river"
+    },
+    {
+      "id": "gallery-5",
+      "description": "Цветущие альпийские луга летом.",
+      "imageUrl": "https://images.unsplash.com/photo-1703514569026-933dfb31f400?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxhbHBpbmUlMjBtZWFkb3d8ZW58MHx8fHwxNzY0MjczOTQ3fDA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageHint": "alpine meadow"
+    },
+    {
+      "id": "gallery-6",
+      "description": "Древний дольмен в лесу, памятник мегалитической культуры.",
+      "imageUrl": "https://images.unsplash.com/photo-1632665394113-75f1159d977f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxhbmNpZW50JTIwZG9sbWVufGVufDB8fHx8MTc2NDI3Mzk0N3ww&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageHint": "ancient dolmen"
+    },
+    {
+      "id": "gallery-7",
+      "description": "Вид с Орлиной полки на долину реки Мезмай.",
+      "imageUrl": "https://images.unsplash.com/photo-1595073758849-878b5f960858?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxjbGlmZiUyMHZpZXd8ZW58MHx8fHwxNzYQyNzM5NDd8MA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageHint": "cliff view"
+    },
+    {
+      "id": "gallery-8",
+      "description": "Один из водопадов Руфабго в осеннем лесу.",
+      "imageUrl": "https://images.unsplash.com/photo-1572307962835-ad77b2e88301?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxhdXR1bW4lMjB3YXRlcmZhbGx8ZW58MHx8fHwxNzY0MjczOTQ4fDA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageHint": "autumn waterfall"
+    },
+    {
+      "id": "gallery-9",
+      "description": "Конная прогулка по живописным тропам Адыгеи.",
+      "imageUrl": "https://images.unsplash.com/photo-1508582925718-12be0cf69559?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxob3JzZWJhY2slMjByaWRpbmd8ZW58MHx8fHwxNzY0MjczOTQ3fDA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageHint": "horseback riding"
+    },
+    {
+      "id": "gallery-10",
+      "description": "Скальные образования в Хаджохской теснине.",
+      "imageUrl": "https://images.unsplash.com/photo-1661757015878-4cfd1ad68c44e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxyb2NrJTIwZm9ybWF0aW9uc3xlbnwwfHx8fDE3NjQyNzM5NDh8MA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageHint": "rock formations"
+    },
+    {
+      "id": "gallery-11",
+      "description": "Панорама плато Лаго-Наки с высоты птичьего полета.",
+      "imageUrl": "https://images.unsplash.com/photo-1752503382485-6e67220fe112?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxwbGF0ZWF1JTIwcGFub3JhbWF8ZW58MHx8fHwxNzY0MjczOTQ3fDA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageHint": "plateau panorama"
+    },
+    {
+      "id": "gallery-12",
+      "description": "Чайные плантации в окрестностях Солох-аула, самого северного чая в мире.",
+      "imageUrl": "https://images.unsplash.com/photo-1723141614013-6b60f3a7fe4b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8dGVhJTIwcGxhbnRhdGlvbnN8ZW58MHx8fHwxNzY0MjczOTQ3fDA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageHint": "tea plantations"
+    },
+    {
+      "id": "hotels-page-header",
+      "description": "Cozy hotel lobby with a modern fireplace.",
+      "imageUrl": "https://images.unsplash.com/photo-1596394516093-501ba68a0ba6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxob3RlbCUyMGxvYmJ5fGVufDB8fHx8MTc2NDM2MTE1MXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "hotel lobby"
+    },
+    {
+      "id": "hotel-dahovskaya-sloboda",
+      "description": "A hotel complex with a pool and mountain view.",
+      "imageUrl": "https://images.unsplash.com/photo-1610641818989-c2051b5e2cfd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxob3RlbCUyMHdpdGglMjBwb29sfGVufDB8fHx8MTc2NDM2MTQ5MHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "hotel pool"
+    },
+    {
+      "id": "hotel-guamka-laterrasa",
+      "description": "A cozy hotel with a beautiful terrace view.",
+      "imageUrl": "https://images.unsplash.com/photo-1580587771525-78b9dba3b914?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxjb3p5JTIwaG90ZWx8ZW58MHx8fHwxNzY0MzYxNDkwfDA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageHint": "cozy hotel"
+    },
+    {
+      "id": "hotel-park-hadzhoh",
+      "description": "A hotel building surrounded by a green park.",
+      "imageUrl": "https://images.unsplash.com/photo-1566073771259-6a8506099945?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxob3RlbCUyMGV4dGVyaW9yfGVufDB8fHx8MTc2NDM2MTQ5MHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "hotel exterior"
+    },
+    {
+      "id": "hotel-gornoe-vdohnovenie",
+      "description": "Wooden cabins in a mountain setting.",
+      "imageUrl": "https://images.unsplash.com/photo-1598463593327-2692598c117b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxtb3VudGFpbiUyMGNhYmlufGVufDB8fHx8MTc2NDM2MTQ5MHww&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageHint": "mountain cabin"
+    },
+    {
+      "id": "hotel-vodnaya-riviera",
+      "description": "A luxury spa resort with thermal pools.",
+      "imageUrl": "https://images.unsplash.com/photo-1540541338287-41700207dee6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxob3RlbCUyMHNwYXxlbnwwfHx8fDE3NjQzNjE4MzR8MA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageHint": "hotel spa"
+    },
+    {
+      "id": "culture-page-header",
+      "description": "Adyghe national costume elements and patterns.",
+      "imageUrl": "https://images.unsplash.com/photo-1516938923187-5a52d80d2862?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxlbGRlcmx5JTIwdHJhZGl0aW9uYWx8ZW58MHx8fHwxNzY1MzgxODgzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "ethnic pattern"
+    },
+    {
+      "id": "culture-khabze",
+      "description": "An old wise man representing Adyghe traditions.",
+      "imageUrl": "https://images.unsplash.com/photo-1628157588553-5ee30a6c5aa9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxNXx8ZWxkZXJseSUyMG1hbnxlbnwwfHx8fDE3NjUzODE4ODN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "elderly man"
+    },
+    {
+      "id": "culture-cuisine",
+      "description": "Freshly made Adyghe cheese on a wooden board.",
+      "imageUrl": "https://images.unsplash.com/photo-1628637384214-a3f705d67a99?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxmcmVzaCUyMGNoZWVzZXxlbnwwfHx8fDE3NjUzODE4ODN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "fresh cheese"
+    },
+    {
+      "id": "culture-music",
+      "description": "Traditional Caucasian string instrument.",
+      "imageUrl": "https://images.unsplash.com/photo-1598991275491-380621183a31?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx0cmFkaXRpb25hbCUyMG11c2ljYWwlMjBpbnN0cnVtZW50fGVufDB8fHx8MTc2NTM4MTg4M3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "musical instrument"
+    },
+    {
+      "id": "culture-crafts",
+      "description": "Gold embroidery on fabric.",
+      "imageUrl": "https://images.unsplash.com/photo-1587869680269-3a109a475143?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxnb2xkJTIwZW1icm9pZGVyeXxlbnwwfHx8fDE3NjUzODE4ODN8MA&ixlibrb-4.1.0&q=80&w=1080",
+      "imageHint": "gold embroidery"
+    }
+  ]
+}
